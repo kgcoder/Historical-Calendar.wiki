@@ -11,7 +11,7 @@ The first year is 10,000 BC. Second year is 9999 BC. And so on. Year 10 000 of t
 As you can see, most of the times no era labels are needed. 
 
 ### How to use this system
-Calendar reform is not needed for the new calendar to be practical. You just start using it right now. Install a special program (Converter) to convert dates on the web. In the future we will also have a date converter for ebooks. The idea is to have new dates in all of the existing history literature. 
+Calendar reform is not needed for the new calendar to be practical. You just start using it right now. Install a [special program](https://chrome.google.com/webstore/detail/old-era-ancient-date-conv/pempolhchcmklhmhghjbmiepkamocddn) (Converter) to convert dates on the web. In the future we will also have a date converter for ebooks. The idea is to have new dates in all of the existing history literature. 
 
 ### Who is it for? 
 It will be used by people who are interested in ancient history. 
