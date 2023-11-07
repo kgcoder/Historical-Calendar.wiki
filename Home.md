@@ -1,12 +1,13 @@
 # Historical Calendar
 Historical Calendar is a year numbering system with the starting point well before the beginning of written history. This means that for all of history, no matter how ancient it is, years are numbered in ascending order.
 
-### What is the starting point of this new system?
+### What is the starting point of this new system?  
 The first year is 10,000 BC. Second year is 9999 BC. And so on. Year 10 000 of this system corresponds to year 1 BC. The next year (AD 1) is 1,0001. We separate the first digit with a comma to show that it is optional. For example, the current year is 1,2023 but most of the time you’ll be calling it just 2023. The extra digit is added automatically where AD/CE labels are used.
 
 ### Examples
-Reign of Augustus (27 BC - AD 14): 9974 – 1,0014.
-Reign of Tiberius (AD 14 - 37): 1,0014 – 37
+* Reign of Augustus (27 BC - AD 14): 9974 – 1,0014.
+* Reign of Tiberius (AD 14 - 37): 1,0014 – 37
+
 As you can see, most of the times no era labels are needed. 
 
 ### How to use this system
