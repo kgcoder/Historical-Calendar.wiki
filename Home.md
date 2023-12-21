@@ -26,3 +26,6 @@ The only reason this project exists is because counting years of history backwar
 
 ### Objections
 This project will be misunderstood by many. It’s likely that right now you have a ton of objections. You may think that the problem I’m trying to solve is not a problem at all. You may think that the starting point of Historical Calendar is arbitrary. You may think that the success of the project is improbable. Whatever your objections are, I can guarantee you, that all of them are complete bullshit. One of my goals with this wiki is to address them. I will gradually answer all possible questions and objections on different pages of this wiki. 
+
+### The old website
+You can find more info on this website: [https://oldera.org](https://oldera.org). But I plan to bring all useful information from that website to this wiki over time. For a long time I focused on converting BC dates and wasn't planning on converting any AD dates. So, naturally I thought that there must be a name for that 10000 year long era (from 10,000 BC to 1 BC). I called it Old Era. That's why the old website has the same name. But now I think a special name for that period of time is unnecessary. It can be called just the 1st decamillennium of history (which it is, even if you use the Christian timeline). Decamillennium is nothing more than a unit of time, just like century or millennium. 
